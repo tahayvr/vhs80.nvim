@@ -1,0 +1,1 @@
+require("vhs80").colorscheme()
